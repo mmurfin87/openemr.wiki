@@ -1,3 +1,3 @@
 [[Patient Demographics]]
 
-[[Layouts]]
+[[Lists and Layouts]]
