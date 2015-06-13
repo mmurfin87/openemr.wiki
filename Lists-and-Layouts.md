@@ -15,9 +15,34 @@ This functionality was introduced in commit 3f64172785716a933d50f85d384fc5323347
 
 In this commit, the column names of the patient_data table are added manually to the layout_options table as they are to this date, but additional columns were not added to the patient_data table if added to the layout. The functionality was restricted to reordering and modifying input types and lengths (changing to list, setting min/max lengths, setting required/unused/option, etc).
 
-----------
-more to come here
-----------
+-----
+
+The patient_data table altering came about because of a thread in the Developers table complaining about the inability of the interface/super/edit_layouts.php UI to move fields from one group to another. https://sourceforge.net/p/openemr/discussion/202506/thread/2cd29333/ .
+
+User CFAPress made the commit 87acc4cbbcc2b4257576b1922fe751b7e847996c on Monday, April 13, 2009 with the commit message noting "bug fix and added logging". This functionality was introduced in the 3.2.0 release. As part of the thread mentioned above, CFAPress commented
+
+>.:| WOW |:.
+
+>Ok, I think there's a monster bug lurking and I was the mad scientist that created it.
+
+>I did not realize that when a field is added/removed from the Demographics layout that the patient_data table has to be altered as well. I believed there was another table that stored the related patient data. (Wouldn't that be nice?!) So, I've got to dig into the code and create the necessary ALTER TABLE commands to fix this bug.
+
+>YIKES!
+
+>Yet again, the deep integration between code and data strikes hard!
+
+>I committed the bug fix to CVS this morning with added logging too.
+
+>I have not figured out the best way to allow a Field to be moved between Groups. There are any number of methods. I'm thinking of a popup menu that allows a Field to be moved or deleted. The button that now only deletes could be turned into a multipurpose one that brings up a popup window to choose: Move or Delete.
+
+>Jason
+
+2009-04-13
+https://sourceforge.net/p/openemr/discussion/202506/thread/2cd29333/#b25a/034b
+
+Developer Tony McCormick [expressed concern](https://sourceforge.net/p/openemr/discussion/202506/thread/2cd29333/#b25a/034b/3797) and [so did](https://sourceforge.net/p/openemr/discussion/202506/thread/2cd29333/#b25a/034b/2e34) [[Rod Roark (sunsetsystems)|https://github.com/sunsetsystems]]
+
+-----
 
 Note these comments from users on the forum over the years about the table-altering features
 
