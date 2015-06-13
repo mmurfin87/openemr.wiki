@@ -13,6 +13,8 @@ Note on the 'id', 'pid', and 'pubpid' columns in the patient_data table:
 2009-03-25
 https://sourceforge.net/p/openemr/discussion/202506/thread/801fcd99/
 
+-----
+
 Also note this later unrelated comment by CFAPress:
 
 >To answer your original question, there are three IDs in the patient_data table:
