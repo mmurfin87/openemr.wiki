@@ -12,3 +12,16 @@ Note on the 'id', 'pid', and 'pubpid' columns in the patient_data table:
 
 2009-03-25
 https://sourceforge.net/p/openemr/discussion/202506/thread/801fcd99/
+
+Also note this later unrelated comment by CFAPress:
+
+>To answer your original question, there are three IDs in the patient_data table:
+
+>id - this is unique to the table and used as the primary key
+>pid - this is used everywhere in the database and can be considered the real patient ID
+>pubpid - this is used lots of places too, just to make life hard  :)
+
+>Jason
+
+2009-08-10
+https://sourceforge.net/p/openemr/discussion/202506/thread/a465700f/#97d8/ae43
