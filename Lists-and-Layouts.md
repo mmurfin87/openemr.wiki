@@ -10,6 +10,28 @@ This functionality was introduced in commit 3f64172785716a933d50f85d384fc5323347
 > Rod
 > www.sunsetsystems.com
 
+2007-12-11
 [https://sourceforge.net/p/openemr/discussion/202506/thread/ae0ed720/](https://sourceforge.net/p/openemr/discussion/202506/thread/ae0ed720/)
 
 In this commit, the column names of the patient_data table are added manually to the layout_options table as they are to this date, but additional columns were not added to the patient_data table if added to the layout. The functionality was restricted to reordering and modifying input types and lengths (changing to list, setting min/max lengths, setting required/unused/option, etc).
+
+----------
+more to come here
+----------
+
+Note these comments from users on the forum over the years about the table-altering features
+
+>The layout engine has a counter-intuitive design that the more experienced people are aware of, and that the less experienced users learn the hard way.
+
+>It does not simply control the layout, it controls the database.
+
+>If you add a new field, it not only adds the field to the layout, but it creates a new row in the database. If you delete a field, it deletes the row in the database.
+
+>Because it does this, deleting a field in the layout results in a loss of all of the data that was in that table row. That is why Tony stated to keep the field and just change it to unused.
+
+>Personally, I feel that this design is inappropriate and dangerous. Layout should be separated from database. You should have one area where you modify the database and a separate area where layout is modified.
+
+>David Eschelbacher MD
+
+2013-07-11
+https://sourceforge.net/p/openemr/discussion/202506/thread/f28ea946/#6e29
