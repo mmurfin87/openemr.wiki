@@ -43,6 +43,7 @@ https://sourceforge.net/p/openemr/discussion/202506/thread/2cd29333/#b25a/034b
 It isn't immediately clear what bug CFAPress was referring to as the one he created prior to this commit (will research this). Developer Tony McCormick [expressed concern](https://sourceforge.net/p/openemr/discussion/202506/thread/2cd29333/#b25a/034b/3797) and [so did](https://sourceforge.net/p/openemr/discussion/202506/thread/2cd29333/#b25a/034b/2e34) [[Rod Roark (sunsetsystems)|https://github.com/sunsetsystems]] over modifying the database in this way but it appears that this code made it into the master branch and has been included ever since. CFAPress responded to Tony and Rod's concerns in [this post](https://sourceforge.net/p/openemr/discussion/202506/thread/2cd29333/#b25a/1782) saying it would be easy to rollback the commit - indicating it was already applied - but no further comments were made to the thread and no rollbacks are evident in the commit history as the next commit touching that file occurred by CFAPress again on May 8 (almost a month later) in commit 96c320c202ec7593b8b321c2b790f7ac4c9f33e7 that was unrelated to altering databases.
 
 CFAPress expanded the tables that are affected by adding/removing fields in the Layouts editor in the next commit ae0c6ab80f978b68efd4770a6fafa86355917def on the same day about an hour and a half later.
+
 -----
 
 Note these comments from users on the forum over the years about the table-altering features
