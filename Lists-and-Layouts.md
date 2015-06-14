@@ -15,7 +15,7 @@ This functionality was introduced in commit 3f64172785716a933d50f85d384fc5323347
 
 In this commit, the column names of the patient_data table are added manually to the layout_options table as they are to this date, but additional columns were not added to the patient_data table if added to the layout. The functionality was restricted to reordering and modifying input types and lengths (changing to list, setting min/max lengths, setting required/unused/option, etc).
 
------
+# Database Altering Layout Functionality
 
 The patient_data table altering came about because of a thread in the Developers table complaining about the inability of the interface/super/edit_layouts.php UI to move fields from one group to another. https://sourceforge.net/p/openemr/discussion/202506/thread/2cd29333/ .
 
@@ -44,6 +44,8 @@ It isn't immediately clear what bug CFAPress was referring to as the one he crea
 
 -----
 
+# Negative comments on this functionality
+
 Note these comments from users on the forum over the years about the table-altering features:
 
 >Don't delete fields, just make them "unused" and they will disappear off the screen without breaking the database.
@@ -55,7 +57,7 @@ Note these comments from users on the forum over the years about the table-alter
 2013-07-11
 https://sourceforge.net/p/openemr/discussion/202506/thread/f28ea946/#36c7
 
-and next in the same thread:
+### and next in the same thread:
 
 >The layout engine has a counter-intuitive design that the more experienced people are aware of, and that the less experienced users learn the hard way.
 
@@ -72,7 +74,7 @@ and next in the same thread:
 2013-07-11
 https://sourceforge.net/p/openemr/discussion/202506/thread/f28ea946/#6e29
 
-Here is another post in a different thread:
+### Here is another post in a different thread:
 
 >Fields not used in Demographics should be changed into unused and DO NOT DELETE these fields! It can have serious problems when deleted.
 >You can add as many fields you like.
@@ -81,3 +83,31 @@ Here is another post in a different thread:
 
 2013-11-28
 https://sourceforge.net/p/openemr/discussion/202504/thread/73c4419a/#458d
+
+## Someone deleted the social security field by accident: 
+
+>I mistakenly deleted the social security label because I didn't think i would ever need it in Guatemala. Now, the system won't save any of the demographic information and I can't reload the SS # label. Any ideas?
+>Thank you!
+
+>Anne Ruch
+
+2014-02-06
+https://sourceforge.net/p/openemr/discussion/202504/thread/0f35afe2/#71d9
+
+This was followed up by Kevin Yeh and fsgl discussing how there needed to be warnings on the layout page
+
+>If I had a dollar for every time this issue came up, I might be motivated enough to add stronger warnings in the layout editor.
+
+>Kevin Yeh
+
+2014-02-06 
+https://sourceforge.net/p/openemr/discussion/202504/thread/0f35afe2/#2f87
+
+>Since we are not going to get sticky posts anytime soon; sure, go ahead and put a big, fat advisory just below the Demographics Delete button. There is a bold warning for Import Configuration.
+
+>The advisory would be more immediate and potent than a sticky post.
+
+>fsgl
+
+2014-02-06 
+https://sourceforge.net/p/openemr/discussion/202504/thread/0f35afe2/#aaed
