@@ -44,7 +44,18 @@ It isn't immediately clear what bug CFAPress was referring to as the one he crea
 
 -----
 
-Note these comments from users on the forum over the years about the table-altering features
+Note these comments from users on the forum over the years about the table-altering features:
+
+>Don't delete fields, just make them "unused" and they will disappear off the screen without breaking the database.
+
+>The delete option needs to be removed from that tool.
+
+>--Tony
+
+2013-07-11
+https://sourceforge.net/p/openemr/discussion/202506/thread/f28ea946/#36c7
+
+and next in the same thread:
 
 >The layout engine has a counter-intuitive design that the more experienced people are aware of, and that the less experienced users learn the hard way.
 
