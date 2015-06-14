@@ -71,3 +71,13 @@ and next in the same thread:
 
 2013-07-11
 https://sourceforge.net/p/openemr/discussion/202506/thread/f28ea946/#6e29
+
+Here is another post in a different thread:
+
+>Fields not used in Demographics should be changed into unused and DO NOT DELETE these fields! It can have serious problems when deleted.
+>You can add as many fields you like.
+
+>Pieter W
+
+2013-11-28
+https://sourceforge.net/p/openemr/discussion/202504/thread/73c4419a/#458d
