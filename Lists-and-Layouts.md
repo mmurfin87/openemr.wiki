@@ -48,6 +48,21 @@ It isn't immediately clear what bug CFAPress was referring to as the one he crea
 
 Note these comments from users on the forum over the years about the table-altering features:
 
+## User exploring the layouts functionality deleted unspecified fields and was unable to create new patients afterwards
+
+>I have been playing around with demographic layout for quite some time.
+
+>I noticed that whenever I deleted a group/field for that particular layout, I would not be able to create a new patient any more for some reasons. The only way to restore openEMR back is to reinstall it again. Is there a better way to do it?
+
+>The reason why I edited the demographic layout because I only need a couple of information. So, is there a way to do it without messing with the source codes? Or even if need to change the source files, which files need to be edited? From my observation, I noticed that many files would be affected. I might be wrong.
+
+>Please advice.
+
+>Syah
+
+2013-07-11
+https://sourceforge.net/p/openemr/discussion/202506/thread/f28ea946/#a898
+
 >Don't delete fields, just make them "unused" and they will disappear off the screen without breaking the database.
 
 >The delete option needs to be removed from that tool.
@@ -56,8 +71,6 @@ Note these comments from users on the forum over the years about the table-alter
 
 2013-07-11
 https://sourceforge.net/p/openemr/discussion/202506/thread/f28ea946/#36c7
-
-### and next in the same thread:
 
 >The layout engine has a counter-intuitive design that the more experienced people are aware of, and that the less experienced users learn the hard way.
 
@@ -74,7 +87,7 @@ https://sourceforge.net/p/openemr/discussion/202506/thread/f28ea946/#36c7
 2013-07-11
 https://sourceforge.net/p/openemr/discussion/202506/thread/f28ea946/#6e29
 
-### Here is another post in a different thread:
+## A different thread:
 
 >Fields not used in Demographics should be changed into unused and DO NOT DELETE these fields! It can have serious problems when deleted.
 >You can add as many fields you like.
@@ -111,3 +124,25 @@ https://sourceforge.net/p/openemr/discussion/202504/thread/0f35afe2/#2f87
 
 2014-02-06 
 https://sourceforge.net/p/openemr/discussion/202504/thread/0f35afe2/#aaed
+
+## User looking for information on how to hide demographics using layout engine
+
+>Can someone tell me how the feature for hiding a field works and will it work for the demographics form. I am trying to keep a field from being displayed when there is information in the SS field.
+
+>Thanks
+
+>Terry
+
+2015-03-07
+https://sourceforge.net/p/openemr/discussion/202506/thread/8387cc11/#4784
+
+>Hi Terry,
+
+>Go to Administration/Layouts/Demographics to change field to Unused in the UOR column. This will hide the particular field irrespective of entered data.
+
+>Users in the past have made the mistake of deleting fields in the layout_options table. To their dismay, this maneuver is the quickest way to temporarily toast OpenEMR.
+
+>fsgl
+
+2015-03-07
+https://sourceforge.net/p/openemr/discussion/202506/thread/8387cc11/#cf19
