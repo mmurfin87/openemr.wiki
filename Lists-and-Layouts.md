@@ -44,7 +44,7 @@ It isn't immediately clear what bug CFAPress was referring to as the one he crea
 
 -----
 
-# Negative comments on this functionality
+# Comments on the database-altering functionality of the Layout-Based Fields Engine
 
 Note these comments from users on the forum over the years about the table-altering features:
 
